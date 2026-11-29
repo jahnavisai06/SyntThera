@@ -36,6 +36,8 @@ docs/                proposal
 
 ## Run
 
+On macOS/Linux, use `.venv/bin/python` instead of `.venv/Scripts/python.exe`.
+
 ```bash
 .venv/Scripts/python.exe pipeline/01_build_signatures.py
 .venv/Scripts/python.exe pipeline/02_lincs_consensus.py
